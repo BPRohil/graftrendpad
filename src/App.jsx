@@ -99,7 +99,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 129154937419.75,
             2023: 146699501670.14,
             2024: 441709437495,
-            2025: 177378511263,
+            2025: 196959303726,
         },
         {
             category: "PENDAPATAN PAJAK",
@@ -108,7 +108,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 64719735158.35,
             2023: 69895966472,
             2024: 68421168580,
-            2025: 91339071465,
+            2025: 101490140322,
         },
         {
             category: "Pajak Reklame",
@@ -117,7 +117,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 1919828959,
             2023: 1913609655,
             2024: 2156625140,
-            2025: 885679939,
+            2025: 955659926,
         },
         {
             category: "Pajak Air Tanah",
@@ -126,7 +126,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 1012700833,
             2023: 835997454,
             2024: 697867198,
-            2025: 785787444,
+            2025: 889199523,
         },
         {
             category: "Pajak Sarang Burung Walet",
@@ -135,7 +135,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 52792000,
             2023: 64125000,
             2024: 129781500,
-            2025: 41635000,
+            2025: 41985000,
         },
         {
             category: "Pajak Mineral Bukan Logam dan Batuan Lainnya",
@@ -144,7 +144,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 1159335420,
             2023: 697370281,
             2024: 1675660506,
-            2025: 1952731440,
+            2025: 2256457760,
         },
         {
             category:
@@ -154,7 +154,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 7186195995,
             2023: 8713053509,
             2024: 9127424031,
-            2025: 8251619770,
+            2025: 9176113418,
         },
         {
             category: "Pajak Bea Perolehan Hak Atas Tanah dan Bangunan / BPHTB",
@@ -163,7 +163,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 10858456459,
             2023: 12520343893,
             2024: 3790939396,
-            2025: 4027020814,
+            2025: 4303685321,
         },
         {
             category: "PBJT Makan atau minum",
@@ -172,7 +172,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 6285602900,
             2023: 5200103304,
             2024: 6576426115,
-            2025: 3390815088,
+            2025: 3696842093,
         },
         {
             category: "PBJT Tenaga Listrik",
@@ -181,7 +181,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 33470304870.35,
             2023: 36631115716,
             2024: 40352216576,
-            2025: 27465390963,
+            2025: 31326359420,
         },
         {
             category: "PBJT Perhotelan",
@@ -190,7 +190,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 1310443617,
             2023: 1398745560,
             2024: 1758307990,
-            2025: 1193935931,
+            2025: 1262643049,
         },
         {
             category: "PBJT Parkir",
@@ -199,7 +199,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 830943304,
             2023: 1144664074,
             2024: 851883864,
-            2025: 574942534,
+            2025: 583596134,
         },
         {
             category: "PBJT Kesenian dan Hiburan",
@@ -208,7 +208,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 633130801,
             2023: 776838026,
             2024: 1304036264,
-            2025: 989961439,
+            2025: 996430439,
         },
         {
             category: "Opsen Pajak Kendaraan Bermotor (PKB)",
@@ -217,7 +217,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 0,
             2023: 0,
             2024: 0,
-            2025: 22826957667,
+            2025: 24676939886,
         },
         {
             category: "Opsen Bea Balik Nama Kendaraan Bermotor (BBNKB)",
@@ -226,7 +226,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
             2022: 0,
             2023: 0,
             2024: 0,
-            2025: 18952593436,
+            2025: 21324228353,
         },
     ]
 
@@ -376,7 +376,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
         return years.map((year) => {
             const yearData = {
                 year:
-                    year === 2025 ? "2025 (s/d 10 September)" : year.toString(),
+                    year === 2025 ? "2025 (s/d 30 September)" : year.toString(),
             }
             rawData.forEach((item) => {
                 yearData[item.category] = item[year] / 1000000000 // Convert to billions
@@ -1201,7 +1201,7 @@ const TaxRevenueDashboard = ({ onLogout }) => {
                                         2022,
                                         2023,
                                         2024,
-                                        "2025 ( s/d 10 September)",
+                                        "2025 ( s/d 30 September)",
                                     ].map((year) => (
                                         <th
                                             key={year}
